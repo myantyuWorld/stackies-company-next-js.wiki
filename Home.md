@@ -6,6 +6,7 @@ Welcome to the stackies-company-next-js wiki!
 ![image](https://user-images.githubusercontent.com/26809782/236792560-2f570edc-c2f3-400c-b60f-fff2152a031c.png)
 
 ## ユーザー検索
+[dynamodbで配列の取り扱いについて](https://qiita.com/Yuuki46240345/items/01f6baf4c04b69f6a9b2)
 ![image](https://user-images.githubusercontent.com/26809782/236801360-7cf48dff-cfee-4920-b884-ef514e133cba.png)
 
 
