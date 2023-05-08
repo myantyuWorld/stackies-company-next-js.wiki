@@ -6,5 +6,6 @@ Welcome to the stackies-company-next-js wiki!
 ![image](https://user-images.githubusercontent.com/26809782/236792560-2f570edc-c2f3-400c-b60f-fff2152a031c.png)
 
 ## ユーザー検索
-![image](https://user-images.githubusercontent.com/26809782/236792588-4f90338b-0d83-47f6-a2eb-42ab5adeabd4.png)
+![image](https://user-images.githubusercontent.com/26809782/236800992-ccac2e39-f0c1-49e0-ac94-b77ebbb65150.png)
+
 
