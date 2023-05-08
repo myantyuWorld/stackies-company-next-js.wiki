@@ -1,4 +1,10 @@
 Welcome to the stackies-company-next-js wiki!
 
 <img width="1127" alt="image" src="https://user-images.githubusercontent.com/26809782/236738285-b3bcec59-5991-4d3d-b97e-d77ac0445f72.png">
-<img width="682" alt="image" src="https://user-images.githubusercontent.com/26809782/236756265-69a1a75c-78a2-4cff-97de-8e5841cda8a1.png">
+
+## ダッシュボード
+![image](https://user-images.githubusercontent.com/26809782/236792560-2f570edc-c2f3-400c-b60f-fff2152a031c.png)
+
+## ユーザー検索
+![image](https://user-images.githubusercontent.com/26809782/236792588-4f90338b-0d83-47f6-a2eb-42ab5adeabd4.png)
+
